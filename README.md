@@ -1,16 +1,15 @@
-# identificao_de_aves
+# Identificação de Aves da Baixada Santista
 
-Feira Tec
+🦜 Bird Identifier App
 
-## Getting Started
+Um aplicativo Flutter que utiliza Teachable Machine e TensorFlow Lite (TFLite) para identificar espécies de aves a partir de imagens capturadas pela câmera ou selecionadas da galeria.
 
-This project is a starting point for a Flutter application.
+🚀 Tecnologias usadas
 
-A few resources to get you started if this is your first Flutter project:
+Flutter — framework principal para desenvolvimento do app.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Teachable Machine — ferramenta do Google usada para treinar o modelo de reconhecimento de aves.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+TensorFlow Lite (TFLite) — biblioteca usada para rodar o modelo de IA localmente no dispositivo.
+
+Image Picker / Camera — para capturar ou selecionar imagens.

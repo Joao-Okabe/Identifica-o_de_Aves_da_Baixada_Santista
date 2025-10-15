@@ -8,7 +8,6 @@ import 'package:image_picker/image_picker.dart';
 import 'package:tflite_flutter/tflite_flutter.dart' as tfl;
 import 'package:permission_handler/permission_handler.dart';
 
-import 'package:identificao_de_aves/widgets/bottomNavigationBar.dart';
 
 class Tensorflow extends StatefulWidget {
   const Tensorflow({Key? key}) : super(key: key);  // Adicionado key
@@ -192,7 +191,6 @@ class _TensorflowState extends State<Tensorflow> {
           ],
         ),
       ),
-      bottomNavigationBar: CustomBottomNavar(),
     );
   }
 }

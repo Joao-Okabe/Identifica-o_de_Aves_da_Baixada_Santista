@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:identificao_de_aves/tensorflow.dart';
-import 'package:identificao_de_aves/views/home.dart';
+import 'routes.dart'; // Importa o GoRouter configurado
 
 void main() {
   runApp(const MyApp());
@@ -11,21 +10,14 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false, // Set to false to hide the banner
-      title: 'Flutter Demo',
+    return MaterialApp.router(
+      title: 'Identificador de Aves',
       theme: ThemeData(
-        bottomNavigationBarTheme: BottomNavigationBarThemeData(
-          backgroundColor: Colors.green,
-          selectedItemColor: Colors.white,
-          unselectedItemColor: Colors.grey[50],
-          selectedLabelStyle: TextStyle(fontWeight: FontWeight.bold),
-          unselectedLabelStyle: TextStyle(fontSize: 12),
-        ),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.green),
+        useMaterial3: true,
       ),
-
-      home: Tensorflow(),
+      routerConfig: appRouter, // Usa o GoRouter do routes.dart
+      debugShowCheckedModeBanner: false,
     );
   }
 }
-

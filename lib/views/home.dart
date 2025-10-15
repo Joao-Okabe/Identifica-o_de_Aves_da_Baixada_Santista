@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:identificao_de_aves/tensorflow.dart';
-import 'package:identificao_de_aves/views/picture.dart';
 import 'package:identificao_de_aves/views/profile.dart';
 
-import '../widgets/bottomNavigationBar.dart';
+import '../widgets/bottom_navigation_bar.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key, required this.title});
@@ -16,9 +15,9 @@ class HomePage extends StatefulWidget {
 class _MyHomePageState extends State<HomePage> {
   int myIndex = 0;
   List<Widget> widgetList = [
-    const HomePage(title: 'title' ),
+    HomePage(title: 'title' ),
     Tensorflow(),
-    const Profile(),
+    Profile(),
   ];
 
   @override
@@ -32,7 +31,6 @@ class _MyHomePageState extends State<HomePage> {
       body: const Center(
         child: Text('Teste'),
       ),
-      bottomNavigationBar: CustomBottomNavar()
     );
   }
 }
