@@ -13,7 +13,6 @@ class CustomBottomNavBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return BottomNavigationBar(
-      backgroundColor: Colors.green,
       showUnselectedLabels: false,
       currentIndex: currentIndex,
       onTap: onTap,

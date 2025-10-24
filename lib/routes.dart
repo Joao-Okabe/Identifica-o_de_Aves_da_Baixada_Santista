@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:identificao_de_aves/widgets/bottom_navigation_bar.dart';
+import 'package:identificao_de_aves/widgets/tensorflow.dart';
 
 import 'views/home.dart';
-import 'tensorflow.dart';
 import 'views/profile.dart';
 
 final GoRouter appRouter = GoRouter(

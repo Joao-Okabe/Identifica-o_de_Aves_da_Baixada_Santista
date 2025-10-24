@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../widgets/drawer.dart';
 
 class Profile extends StatelessWidget {
   const Profile({super.key});
@@ -6,12 +7,13 @@ class Profile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      drawer: MenuLateral(),
       appBar: AppBar(
-        title: Text("Profile"),
-        backgroundColor: Colors.green,
+        title: const Text("Perfil"),
+        backgroundColor: Colors.blue,
       ),
       body: Center(
-        child: Text("Profile"),
+        child: Text("Perfil"),
       ),
     );
   }

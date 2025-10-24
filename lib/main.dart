@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
-import 'routes.dart'; // Importa o GoRouter configurado
+import 'colors.dart';
+import 'controllers/app_controller.dart';
+import 'controllers/app_widget.dart';
+import 'routes.dart';
+import 'package:provider/provider.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(AppWidget(title: "Página inicial",));
 }
 
 class MyApp extends StatelessWidget {
@@ -12,11 +16,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp.router(
       title: 'Identificador de Aves',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.green),
-        useMaterial3: true,
-      ),
-      routerConfig: appRouter, // Usa o GoRouter do routes.dart
+      routerConfig: appRouter,
       debugShowCheckedModeBanner: false,
     );
   }
