@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:identificao_de_aves/widgets/bottom_navigation_bar.dart';
-import 'package:identificao_de_aves/widgets/tensorflow.dart';
+import 'package:identificao_de_aves/screens/tensorflow_screen.dart';
 
-import 'views/home.dart';
-import 'views/profile.dart';
+import 'screens/home.dart';
 
 final GoRouter appRouter = GoRouter(
   initialLocation: '/home',
@@ -20,11 +19,7 @@ final GoRouter appRouter = GoRouter(
         ),
         GoRoute(
           path: '/tensorflow',
-          builder: (context, state) => const Tensorflow(),
-        ),
-        GoRoute(
-          path: '/profile',
-          builder: (context, state) => const Profile(),
+          builder: (context, state) => const TensorflowScreen(),
         ),
       ],
     ),
@@ -46,8 +41,7 @@ class _IndexedShellState extends State<_IndexedShell> {
   // Lista das telas correspondentes às abas
   final _pages = const [
     HomePage(title: 'Home'),
-    Tensorflow(),
-    Profile(),
+    TensorflowScreen(),
   ];
 
   void _onTap(int index, BuildContext context) {

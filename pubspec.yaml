@@ -26,4 +26,6 @@
   flutter:
     uses-material-design: true
     assets:
-      - assets/
+        - assets/labels.txt
+        - assets/model_unquant.tflite
+        - assets/bird_descriptions.json
